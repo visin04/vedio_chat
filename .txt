@@ -1,0 +1,1 @@
+install nmp i in all folder who has package .json
